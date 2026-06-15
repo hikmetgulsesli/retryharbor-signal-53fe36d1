@@ -1,4 +1,4 @@
-import type { RetryRecord, RetrySettings } from '../../__fixtures__/retryharbor-signal.fixture';
+import type { RetryRecord, RetrySettings, RetryStatus } from '../../__fixtures__/retryharbor-signal.fixture';
 import { getDefaultRecords, defaultSettings } from '../../__fixtures__/retryharbor-signal.fixture';
 
 export type ScreenId =
@@ -17,18 +17,55 @@ export interface PersistedState {
 
 const STORAGE_KEY = 'retryharbor-signal:v1';
 
+const SCREEN_IDS: ScreenId[] = [
+  'record-operations',
+  'pipeline-board',
+  'insights',
+  'settings',
+  'record-editor',
+  'empty',
+];
+
+const RETRY_STATUS: RetryStatus[] = ['queued', 'running', 'failed', 'recovered'];
+
+function isRetryRecord(value: unknown): value is RetryRecord {
+  if (typeof value !== 'object' || value === null) return false;
+  const record = value as Record<string, unknown>;
+  return (
+    typeof record.id === 'string' &&
+    typeof record.name === 'string' &&
+    typeof record.status === 'string' &&
+    RETRY_STATUS.includes(record.status as RetryStatus) &&
+    typeof record.retryAt === 'number' &&
+    Number.isFinite(record.retryAt) &&
+    typeof record.retries === 'number' &&
+    Number.isFinite(record.retries) &&
+    Number.isInteger(record.retries) &&
+    record.retries >= 0
+  );
+}
+
+function isRetrySettings(value: unknown): value is RetrySettings {
+  if (typeof value !== 'object' || value === null) return false;
+  const settings = value as Record<string, unknown>;
+  return (
+    typeof settings.autoRetry === 'boolean' &&
+    typeof settings.darkMode === 'boolean' &&
+    typeof settings.pollingInterval === 'number' &&
+    Number.isFinite(settings.pollingInterval) &&
+    settings.pollingInterval > 0
+  );
+}
+
 function isPersistedState(value: unknown): value is PersistedState {
   if (typeof value !== 'object' || value === null) return false;
-  const candidate = value as Partial<PersistedState>;
+  const candidate = value as Record<string, unknown>;
   return (
     typeof candidate.screen === 'string' &&
+    SCREEN_IDS.includes(candidate.screen as ScreenId) &&
     Array.isArray(candidate.records) &&
-    candidate.records.every((r) => r && typeof r === 'object' && typeof r.id === 'string') &&
-    typeof candidate.settings === 'object' &&
-    candidate.settings !== null &&
-    typeof candidate.settings.autoRetry === 'boolean' &&
-    typeof candidate.settings.darkMode === 'boolean' &&
-    typeof candidate.settings.pollingInterval === 'number'
+    candidate.records.every(isRetryRecord) &&
+    isRetrySettings(candidate.settings)
   );
 }
 
