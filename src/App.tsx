@@ -26,8 +26,11 @@ const SCREEN_COMPONENTS: Record<ScreenId, ComponentType<AnyScreenProps>> = {
   empty: EmptyAndErrorRecoveryRetryharborSignal as ComponentType<AnyScreenProps>,
 };
 
-function buildScreenActions(screen: ScreenId, actions: Actions) {
+function buildScreenActions(state: State, actions: Actions) {
+  const screen = state.screen;
   const navigateTo = (target: ScreenId) => () => actions.navigate(target);
+  const firstId = state.records[0]?.id || 'r-001';
+  const secondId = state.records[1]?.id || 'r-002';
 
   const common = {
     'menu-1': () => {},
@@ -52,14 +55,14 @@ function buildScreenActions(screen: ScreenId, actions: Actions) {
         'account-circle-4': () => {},
         'filter-5': () => {},
         'sort-6': () => {},
-        'edit-7': () => actions.executeNow('r-001'),
-        'edit-8': () => actions.executeNow('r-002'),
-        'edit-9': () => actions.forceFail('r-001'),
-        'edit-10': () => actions.forceFail('r-002'),
+        'edit-7': () => actions.executeNow(firstId),
+        'edit-8': () => actions.executeNow(secondId),
+        'edit-9': () => actions.forceFail(firstId),
+        'edit-10': () => actions.forceFail(secondId),
         'act-retry-load-11': actions.retryLoad,
         'close-12': navigateTo('empty'),
-        'force-fail-13': () => actions.forceFail('r-001'),
-        'execute-now-14': () => actions.executeNow('r-001'),
+        'force-fail-13': () => actions.forceFail(firstId),
+        'execute-now-14': () => actions.executeNow(firstId),
       };
     case 'pipeline-board':
       return {
@@ -68,7 +71,7 @@ function buildScreenActions(screen: ScreenId, actions: Actions) {
         'filter-5': () => {},
         'assignee-6': () => {},
         'new-record-7': actions.createRecord,
-        'promote-to-recovery-8': () => actions.promoteToRecovery('r-001'),
+        'promote-to-recovery-8': () => actions.promoteToRecovery(firstId),
         'more-horiz-9': () => {},
       };
     case 'insights':
@@ -98,7 +101,7 @@ function buildScreenActions(screen: ScreenId, actions: Actions) {
         ...common,
         'account-circle-3': () => {},
         'act-cancel-edit-4': navigateTo('record-operations'),
-        'act-save-record-5': () => actions.updateRecord('r-001', { name: 'updated' }),
+        'act-save-record-5': () => actions.updateRecord(firstId, { name: 'updated' }),
         'close-6': navigateTo('record-operations'),
         'close-7': navigateTo('record-operations'),
         'operations-7': navigateTo('record-operations'),
@@ -130,8 +133,8 @@ function AppShell() {
   }, [state, actions]);
 
   const screenActions = useMemo(
-    () => buildScreenActions(state.screen, actions),
-    [state.screen, actions],
+    () => buildScreenActions(state, actions),
+    [state.screen, state.records, actions],
   );
 
   const CurrentScreen = SCREEN_COMPONENTS[state.screen];

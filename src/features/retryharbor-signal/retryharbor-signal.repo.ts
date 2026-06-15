@@ -1,5 +1,5 @@
 import type { RetryRecord, RetrySettings } from '../../__fixtures__/retryharbor-signal.fixture';
-import { defaultRecords, defaultSettings } from '../../__fixtures__/retryharbor-signal.fixture';
+import { getDefaultRecords, defaultSettings } from '../../__fixtures__/retryharbor-signal.fixture';
 
 export type ScreenId =
   | 'record-operations'
@@ -23,8 +23,12 @@ function isPersistedState(value: unknown): value is PersistedState {
   return (
     typeof candidate.screen === 'string' &&
     Array.isArray(candidate.records) &&
+    candidate.records.every((r) => r && typeof r === 'object' && typeof r.id === 'string') &&
     typeof candidate.settings === 'object' &&
-    candidate.settings !== null
+    candidate.settings !== null &&
+    typeof candidate.settings.autoRetry === 'boolean' &&
+    typeof candidate.settings.darkMode === 'boolean' &&
+    typeof candidate.settings.pollingInterval === 'number'
   );
 }
 
@@ -60,7 +64,7 @@ export const repo = {
   defaults(): PersistedState {
     return {
       screen: 'record-operations',
-      records: defaultRecords,
+      records: getDefaultRecords(),
       settings: defaultSettings,
     };
   },

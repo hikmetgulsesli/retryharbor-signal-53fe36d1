@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useEffect, useMemo, useReducer } from 'react';
 import type { RetryRecord, RetrySettings } from '../../__fixtures__/retryharbor-signal.fixture';
-import { defaultRecords, defaultSettings } from '../../__fixtures__/retryharbor-signal.fixture';
+import { getDefaultRecords, defaultSettings } from '../../__fixtures__/retryharbor-signal.fixture';
 import type { PersistedState, ScreenId } from './retryharbor-signal.repo';
 import { repo } from './retryharbor-signal.repo';
 
@@ -32,8 +32,29 @@ function reducer(state: State, action: Action): State {
   switch (action.type) {
     case 'navigate':
       return { ...state, screen: action.screen };
-    case 'tick':
-      return { ...state, tick: state.tick + 1 };
+    case 'tick': {
+      const now = Date.now();
+      const records = state.records.map((record) => {
+        if (state.settings.autoRetry && record.status === 'queued' && record.retryAt <= now) {
+          return {
+            ...record,
+            status: 'running' as const,
+            retryAt: now + state.settings.pollingInterval,
+          };
+        }
+        if (state.settings.autoRetry && record.status === 'running' && record.retryAt <= now) {
+          const success = Math.random() > 0.3;
+          return {
+            ...record,
+            status: success ? ('recovered' as const) : ('failed' as const),
+            retries: record.retries + 1,
+            retryAt: now + (success ? 0 : 60_000),
+          };
+        }
+        return record;
+      });
+      return { ...state, tick: state.tick + 1, records };
+    }
     case 'addRecord':
       return { ...state, records: [action.record, ...state.records] };
     case 'updateRecord': {
@@ -88,7 +109,7 @@ function reducer(state: State, action: Action): State {
     case 'saveSettings':
       return { ...state, settings: action.settings };
     case 'restoreDefaults':
-      return { ...state, records: defaultRecords, settings: defaultSettings };
+      return { ...state, records: getDefaultRecords(), settings: defaultSettings };
     case 'clearFilters':
       return { ...state, records: state.records };
     case 'hydrate':
@@ -102,7 +123,7 @@ function createInitialState(): State {
   const saved = repo.load();
   return {
     screen: saved?.screen ?? 'record-operations',
-    records: saved?.records ?? defaultRecords,
+    records: saved?.records ?? getDefaultRecords(),
     settings: saved?.settings ?? defaultSettings,
     tick: 0,
   };
