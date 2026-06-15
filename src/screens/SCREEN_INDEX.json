@@ -1,0 +1,670 @@
+[
+  {
+    "screenId": "1d010aa9a4b14e959aeff2e22f317917",
+    "title": "Record Operations - RetryHarbor Signal",
+    "componentName": "RecordOperationsRetryharborSignal",
+    "file": "src/screens/RecordOperationsRetryharborSignal.tsx",
+    "buttons": 14,
+    "inputs": 1,
+    "links": 6,
+    "actions": [
+      {
+        "id": "menu-1",
+        "kind": "button",
+        "label": "Menu",
+        "index": 0
+      },
+      {
+        "id": "sensors-2",
+        "kind": "button",
+        "label": "Sensors",
+        "index": 1
+      },
+      {
+        "id": "notifications-3",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 2
+      },
+      {
+        "id": "account-circle-4",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 3
+      },
+      {
+        "id": "filter-5",
+        "kind": "button",
+        "label": "Filter",
+        "index": 4
+      },
+      {
+        "id": "sort-6",
+        "kind": "button",
+        "label": "Sort",
+        "index": 5
+      },
+      {
+        "id": "edit-7",
+        "kind": "button",
+        "label": "Edit",
+        "index": 6
+      },
+      {
+        "id": "edit-8",
+        "kind": "button",
+        "label": "Edit",
+        "index": 7
+      },
+      {
+        "id": "edit-9",
+        "kind": "button",
+        "label": "Edit",
+        "index": 8
+      },
+      {
+        "id": "edit-10",
+        "kind": "button",
+        "label": "Edit",
+        "index": 9
+      },
+      {
+        "id": "act-retry-load-11",
+        "kind": "button",
+        "label": "ACT_RETRY_LOAD",
+        "index": 10
+      },
+      {
+        "id": "close-12",
+        "kind": "button",
+        "label": "Close",
+        "index": 11
+      },
+      {
+        "id": "force-fail-13",
+        "kind": "button",
+        "label": "Force Fail",
+        "index": 12
+      },
+      {
+        "id": "execute-now-14",
+        "kind": "button",
+        "label": "Execute Now",
+        "index": 13
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-2",
+        "kind": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "insights-3",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logout-6",
+        "kind": "link",
+        "label": "Logout",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "0c46f782ec8544bfa03acc1e4c43e184",
+    "title": "Settings and Preferences - RetryHarbor Signal",
+    "componentName": "SettingsAndPreferencesRetryharborSignal",
+    "file": "src/screens/SettingsAndPreferencesRetryharborSignal.tsx",
+    "buttons": 14,
+    "inputs": 2,
+    "links": 6,
+    "actions": [
+      {
+        "id": "sensors-1",
+        "kind": "button",
+        "label": "Sensors",
+        "index": 0
+      },
+      {
+        "id": "notifications-2",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 1
+      },
+      {
+        "id": "account-circle-3",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 2
+      },
+      {
+        "id": "restore-defaults-4",
+        "kind": "button",
+        "label": "Restore Defaults",
+        "index": 3
+      },
+      {
+        "id": "save-configuration-5",
+        "kind": "button",
+        "label": "Save Configuration",
+        "index": 4
+      },
+      {
+        "id": "workflow-6",
+        "kind": "button",
+        "label": "Workflow",
+        "index": 5
+      },
+      {
+        "id": "notifications-7",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 6
+      },
+      {
+        "id": "display-8",
+        "kind": "button",
+        "label": "Display",
+        "index": 7
+      },
+      {
+        "id": "filters-9",
+        "kind": "button",
+        "label": "Filters",
+        "index": 8
+      },
+      {
+        "id": "button-10-10",
+        "kind": "button",
+        "label": "Button 10",
+        "index": 9
+      },
+      {
+        "id": "edit-11",
+        "kind": "button",
+        "label": "Edit",
+        "index": 10
+      },
+      {
+        "id": "delete-12",
+        "kind": "button",
+        "label": "Delete",
+        "index": 11
+      },
+      {
+        "id": "edit-13",
+        "kind": "button",
+        "label": "Edit",
+        "index": 12
+      },
+      {
+        "id": "delete-14",
+        "kind": "button",
+        "label": "Delete",
+        "index": 13
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-2",
+        "kind": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "insights-3",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logout-6",
+        "kind": "link",
+        "label": "Logout",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "c0d4fbb6967141f491c84f7d9a6c8673",
+    "title": "Insights - RetryHarbor Signal",
+    "componentName": "InsightsRetryharborSignal",
+    "file": "src/screens/InsightsRetryharborSignal.tsx",
+    "buttons": 5,
+    "inputs": 0,
+    "links": 6,
+    "actions": [
+      {
+        "id": "menu-1",
+        "kind": "button",
+        "label": "Menu",
+        "index": 0
+      },
+      {
+        "id": "sensors-2",
+        "kind": "button",
+        "label": "Sensors",
+        "index": 1
+      },
+      {
+        "id": "notifications-3",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 2
+      },
+      {
+        "id": "filter-4",
+        "kind": "button",
+        "label": "FILTER",
+        "index": 3
+      },
+      {
+        "id": "export-summary-5",
+        "kind": "button",
+        "label": "EXPORT SUMMARY",
+        "index": 4
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-2",
+        "kind": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "insights-3",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logout-6",
+        "kind": "link",
+        "label": "Logout",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "860b97cf7e2e4267a7502ba4984eef0d",
+    "title": "Pipeline Board - RetryHarbor Signal",
+    "componentName": "PipelineBoardRetryharborSignal",
+    "file": "src/screens/PipelineBoardRetryharborSignal.tsx",
+    "buttons": 9,
+    "inputs": 1,
+    "links": 6,
+    "actions": [
+      {
+        "id": "menu-1",
+        "kind": "button",
+        "label": "Menu",
+        "index": 0
+      },
+      {
+        "id": "sensors-2",
+        "kind": "button",
+        "label": "Sensors",
+        "index": 1
+      },
+      {
+        "id": "notifications-3",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 2
+      },
+      {
+        "id": "oo-4",
+        "kind": "button",
+        "label": "OO",
+        "index": 3
+      },
+      {
+        "id": "filter-5",
+        "kind": "button",
+        "label": "Filter",
+        "index": 4
+      },
+      {
+        "id": "assignee-6",
+        "kind": "button",
+        "label": "Assignee",
+        "index": 5
+      },
+      {
+        "id": "new-record-7",
+        "kind": "button",
+        "label": "+ New Record",
+        "index": 6
+      },
+      {
+        "id": "promote-to-recovery-8",
+        "kind": "button",
+        "label": "Promote to Recovery",
+        "index": 7
+      },
+      {
+        "id": "more-horiz-9",
+        "kind": "button",
+        "label": "More Horiz",
+        "index": 8
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-2",
+        "kind": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "insights-3",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logout-6",
+        "kind": "link",
+        "label": "Logout",
+        "href": "#",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "screenId": "96313d727aee461ea1fb12e83c77d6fc",
+    "title": "Record Editor - RetryHarbor Signal",
+    "componentName": "RecordEditorRetryharborSignal",
+    "file": "src/screens/RecordEditorRetryharborSignal.tsx",
+    "buttons": 7,
+    "inputs": 5,
+    "links": 7,
+    "actions": [
+      {
+        "id": "sensors-1",
+        "kind": "button",
+        "label": "Sensors",
+        "index": 0
+      },
+      {
+        "id": "notifications-2",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 1
+      },
+      {
+        "id": "account-circle-3",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 2
+      },
+      {
+        "id": "act-cancel-edit-4",
+        "kind": "button",
+        "label": "ACT_CANCEL_EDIT",
+        "index": 3
+      },
+      {
+        "id": "act-save-record-5",
+        "kind": "button",
+        "label": "ACT_SAVE_RECORD",
+        "index": 4
+      },
+      {
+        "id": "close-6",
+        "kind": "button",
+        "label": "close",
+        "index": 5
+      },
+      {
+        "id": "close-7",
+        "kind": "button",
+        "label": "close",
+        "index": 6
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-2",
+        "kind": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "insights-3",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logout-6",
+        "kind": "link",
+        "label": "Logout",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "operations-7",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 6
+      }
+    ]
+  },
+  {
+    "screenId": "283b339f722b42489d9d1e0928a71cae",
+    "title": "Empty and Error Recovery - RetryHarbor Signal",
+    "componentName": "EmptyAndErrorRecoveryRetryharborSignal",
+    "file": "src/screens/EmptyAndErrorRecoveryRetryharborSignal.tsx",
+    "buttons": 7,
+    "inputs": 1,
+    "links": 7,
+    "actions": [
+      {
+        "id": "sensors-1",
+        "kind": "button",
+        "label": "Sensors",
+        "index": 0
+      },
+      {
+        "id": "notifications-2",
+        "kind": "button",
+        "label": "Notifications",
+        "index": 1
+      },
+      {
+        "id": "account-circle-3",
+        "kind": "button",
+        "label": "Account Circle",
+        "index": 2
+      },
+      {
+        "id": "restore-defaults-4",
+        "kind": "button",
+        "label": "Restore Defaults",
+        "index": 3
+      },
+      {
+        "id": "clear-all-filters-5",
+        "kind": "button",
+        "label": "Clear All Filters",
+        "index": 4
+      },
+      {
+        "id": "act-retry-load-6",
+        "kind": "button",
+        "label": "ACT_RETRY_LOAD",
+        "index": 5
+      },
+      {
+        "id": "act-create-record-7",
+        "kind": "button",
+        "label": "ACT_CREATE_RECORD",
+        "index": 6
+      },
+      {
+        "id": "operations-1",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 0
+      },
+      {
+        "id": "pipeline-2",
+        "kind": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "index": 1
+      },
+      {
+        "id": "insights-3",
+        "kind": "link",
+        "label": "Insights",
+        "href": "#",
+        "index": 2
+      },
+      {
+        "id": "settings-4",
+        "kind": "link",
+        "label": "Settings",
+        "href": "#",
+        "index": 3
+      },
+      {
+        "id": "help-5",
+        "kind": "link",
+        "label": "Help",
+        "href": "#",
+        "index": 4
+      },
+      {
+        "id": "logout-6",
+        "kind": "link",
+        "label": "Logout",
+        "href": "#",
+        "index": 5
+      },
+      {
+        "id": "operations-7",
+        "kind": "link",
+        "label": "Operations",
+        "href": "#",
+        "index": 6
+      }
+    ]
+  }
+]
