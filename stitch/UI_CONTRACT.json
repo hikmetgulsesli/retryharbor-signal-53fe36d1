@@ -1,0 +1,1290 @@
+[
+  {
+    "screenId": "1d010aa9a4b14e959aeff2e22f317917",
+    "screenTitle": "Record Operations - RetryHarbor Signal",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 137
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 141
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 145
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 156
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 160
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 173
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 189
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 196
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 248
+      },
+      {
+        "type": "button",
+        "label": "sort",
+        "line": 251
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 273
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 283
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 294
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 308
+      },
+      {
+        "type": "button",
+        "label": "ACT_RETRY_LOAD",
+        "line": 317
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 334
+      },
+      {
+        "type": "button",
+        "label": "Force Fail",
+        "line": 350
+      },
+      {
+        "type": "button",
+        "label": "Execute Now",
+        "line": 351
+      },
+      {
+        "type": "input",
+        "label": "Search by Record ID...",
+        "inputType": "text",
+        "placeholder": "Search by Record ID...",
+        "line": 186
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 137
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 141
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 145
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 156
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 160
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 173
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 189
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 192
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 196
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 248
+      },
+      {
+        "type": "button",
+        "label": "sort",
+        "line": 251
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 273
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 283
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 294
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 308
+      },
+      {
+        "type": "button",
+        "label": "ACT_RETRY_LOAD",
+        "line": 317
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 334
+      },
+      {
+        "type": "button",
+        "label": "Force Fail",
+        "line": 350
+      },
+      {
+        "type": "button",
+        "label": "Execute Now",
+        "line": 351
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search by Record ID...",
+        "inputType": "text",
+        "placeholder": "Search by Record ID...",
+        "line": 186
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 21,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "0c46f782ec8544bfa03acc1e4c43e184",
+    "screenTitle": "Settings and Preferences - RetryHarbor Signal",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 145
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 151
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 155
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 175
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 179
+      },
+      {
+        "type": "button",
+        "label": "Restore Defaults",
+        "line": 193
+      },
+      {
+        "type": "button",
+        "label": "Configuration",
+        "line": 196
+      },
+      {
+        "type": "button",
+        "label": "Workflow",
+        "line": 206
+      },
+      {
+        "type": "button",
+        "label": "Notifications",
+        "line": 210
+      },
+      {
+        "type": "button",
+        "label": "Display",
+        "line": 213
+      },
+      {
+        "type": "button",
+        "label": "Filters",
+        "line": 216
+      },
+      {
+        "type": "button",
+        "label": "toggle-strict",
+        "line": 248
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 303
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 304
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 314
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 315
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 232
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 238
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 262
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 270
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 145
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 151
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 155
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 172
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 175
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 179
+      },
+      {
+        "type": "button",
+        "label": "Restore Defaults",
+        "line": 193
+      },
+      {
+        "type": "button",
+        "label": "Configuration",
+        "line": 196
+      },
+      {
+        "type": "button",
+        "label": "Workflow",
+        "line": 206
+      },
+      {
+        "type": "button",
+        "label": "Notifications",
+        "line": 210
+      },
+      {
+        "type": "button",
+        "label": "Display",
+        "line": 213
+      },
+      {
+        "type": "button",
+        "label": "Filters",
+        "line": 216
+      },
+      {
+        "type": "button",
+        "label": "toggle-strict",
+        "line": 248
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 303
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 304
+      },
+      {
+        "type": "button",
+        "label": "Edit",
+        "line": 314
+      },
+      {
+        "type": "button",
+        "label": "Delete",
+        "line": 315
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 232
+      },
+      {
+        "type": "input",
+        "label": "number",
+        "inputType": "number",
+        "line": 238
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 262
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 270
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 24,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "c0d4fbb6967141f491c84f7d9a6c8673",
+    "screenTitle": "Insights - RetryHarbor Signal",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 131
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 137
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "FILTER",
+        "line": 208
+      },
+      {
+        "type": "button",
+        "label": "EXPORT SUMMARY",
+        "line": 212
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 131
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 137
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 143
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 149
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 163
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 187
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "FILTER",
+        "line": 208
+      },
+      {
+        "type": "button",
+        "label": "EXPORT SUMMARY",
+        "line": 212
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 11,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "860b97cf7e2e4267a7502ba4984eef0d",
+    "screenTitle": "Pipeline Board - RetryHarbor Signal",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 124
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 130
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 142
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 150
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 156
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 185
+      },
+      {
+        "type": "button",
+        "label": "OO",
+        "line": 189
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 202
+      },
+      {
+        "type": "button",
+        "label": "Assignee",
+        "line": 206
+      },
+      {
+        "type": "button",
+        "label": "+ New Record",
+        "line": 214
+      },
+      {
+        "type": "button",
+        "label": "Promote to Recovery",
+        "line": 333
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 383
+      },
+      {
+        "type": "input",
+        "label": "Search records by ID...",
+        "inputType": "text",
+        "placeholder": "Search records by ID...",
+        "line": 179
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 124
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 130
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 142
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 150
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 156
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 182
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 185
+      },
+      {
+        "type": "button",
+        "label": "OO",
+        "line": 189
+      },
+      {
+        "type": "button",
+        "label": "Filter",
+        "line": 202
+      },
+      {
+        "type": "button",
+        "label": "Assignee",
+        "line": 206
+      },
+      {
+        "type": "button",
+        "label": "+ New Record",
+        "line": 214
+      },
+      {
+        "type": "button",
+        "label": "Promote to Recovery",
+        "line": 333
+      },
+      {
+        "type": "button",
+        "label": "more_horiz",
+        "line": 383
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search records by ID...",
+        "inputType": "text",
+        "placeholder": "Search records by ID...",
+        "line": 179
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 16,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "96313d727aee461ea1fb12e83c77d6fc",
+    "screenTitle": "Record Editor - RetryHarbor Signal",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 150
+      },
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 188
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 168
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 171
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "ACT_CANCEL_EDIT",
+        "line": 202
+      },
+      {
+        "type": "button",
+        "label": "ACT_SAVE_RECORD",
+        "line": 205
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 265
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 269
+      },
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 164
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 219
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 226
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 238
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 253
+      },
+      {
+        "type": "input",
+        "label": "Add tag and press Enter...",
+        "inputType": "text",
+        "placeholder": "Add tag and press Enter...",
+        "line": 272
+      },
+      {
+        "type": "form",
+        "label": "form",
+        "line": 213
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 128
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 132
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 136
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 140
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 146
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 150
+      },
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 188
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 168
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 171
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 176
+      },
+      {
+        "type": "button",
+        "label": "ACT_CANCEL_EDIT",
+        "line": 202
+      },
+      {
+        "type": "button",
+        "label": "ACT_SAVE_RECORD",
+        "line": 205
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 265
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 269
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 164
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 219
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 226
+      },
+      {
+        "type": "input",
+        "label": "select",
+        "inputType": "select",
+        "line": 238
+      },
+      {
+        "type": "input",
+        "label": "text",
+        "inputType": "text",
+        "line": 253
+      },
+      {
+        "type": "input",
+        "label": "Add tag and press Enter...",
+        "inputType": "text",
+        "placeholder": "Add tag and press Enter...",
+        "line": 272
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 21,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "283b339f722b42489d9d1e0928a71cae",
+    "screenTitle": "Empty and Error Recovery - RetryHarbor Signal",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 237
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 241
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 245
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 249
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 255
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 259
+      },
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 270
+      },
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 220
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 223
+      },
+      {
+        "type": "button",
+        "label": "Restore Defaults",
+        "line": 274
+      },
+      {
+        "type": "button",
+        "label": "Clear All Filters",
+        "line": 311
+      },
+      {
+        "type": "button",
+        "label": "ACT_RETRY_LOAD",
+        "line": 344
+      },
+      {
+        "type": "button",
+        "label": "ACT_CREATE_RECORD",
+        "line": 364
+      },
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 212
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 237
+      },
+      {
+        "type": "link",
+        "label": "Pipeline",
+        "href": "#",
+        "line": 241
+      },
+      {
+        "type": "link",
+        "label": "Insights",
+        "href": "#",
+        "line": 245
+      },
+      {
+        "type": "link",
+        "label": "Settings",
+        "href": "#",
+        "line": 249
+      },
+      {
+        "type": "link",
+        "label": "help",
+        "href": "#",
+        "line": 255
+      },
+      {
+        "type": "link",
+        "label": "logout",
+        "href": "#",
+        "line": 259
+      },
+      {
+        "type": "link",
+        "label": "Operations",
+        "href": "#",
+        "line": 270
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "sensors",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "notifications",
+        "line": 220
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 223
+      },
+      {
+        "type": "button",
+        "label": "Restore Defaults",
+        "line": 274
+      },
+      {
+        "type": "button",
+        "label": "Clear All Filters",
+        "line": 311
+      },
+      {
+        "type": "button",
+        "label": "ACT_RETRY_LOAD",
+        "line": 344
+      },
+      {
+        "type": "button",
+        "label": "ACT_CREATE_RECORD",
+        "line": 364
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Search operations...",
+        "inputType": "text",
+        "placeholder": "Search operations...",
+        "line": 212
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 15,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
