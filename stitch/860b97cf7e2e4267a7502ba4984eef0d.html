@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pipeline Board - RetryHarbor Signal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=Geist:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#283044",
+                        "on-secondary": "#1000a9",
+                        "surface-dim": "#0b1326",
+                        "error": "#ffb4ab",
+                        "on-tertiary-container": "#005c6e",
+                        "secondary-fixed": "#e1e0ff",
+                        "on-tertiary-fixed": "#001f27",
+                        "on-primary-container": "#6c4f00",
+                        "secondary": "#c0c1ff",
+                        "surface-tint": "#f9bd22",
+                        "surface-container-low": "#131b2e",
+                        "on-primary-fixed-variant": "#5c4300",
+                        "tertiary": "#b6edff",
+                        "background": "#0b1326",
+                        "surface-variant": "#2d3449",
+                        "on-surface": "#dae2fd",
+                        "on-secondary-fixed": "#07006c",
+                        "on-primary-fixed": "#261a00",
+                        "on-tertiary-fixed-variant": "#004e5d",
+                        "surface-container-high": "#222a3d",
+                        "secondary-container": "#3131c0",
+                        "on-secondary-fixed-variant": "#2f2ebe",
+                        "on-background": "#dae2fd",
+                        "on-tertiary": "#003641",
+                        "primary-fixed-dim": "#f9bd22",
+                        "surface-container": "#171f33",
+                        "primary": "#ffe1a7",
+                        "inverse-surface": "#dae2fd",
+                        "secondary-fixed-dim": "#c0c1ff",
+                        "primary-fixed": "#ffdf9f",
+                        "primary-container": "#fbbf24",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-container": "#b0b2ff",
+                        "on-error": "#690005",
+                        "surface": "#0b1326",
+                        "inverse-primary": "#795900",
+                        "surface-container-highest": "#2d3449",
+                        "outline": "#9c8f79",
+                        "on-surface-variant": "#d3c5ac",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#afecff",
+                        "surface-bright": "#31394d",
+                        "surface-container-lowest": "#060e20",
+                        "tertiary-container": "#34daff",
+                        "tertiary-fixed-dim": "#30d8fd",
+                        "on-primary": "#402d00",
+                        "outline-variant": "#4f4633"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-padding-sm": "12px",
+                        "table-row-height": "36px",
+                        "unit": "4px",
+                        "gutter": "12px",
+                        "container-padding-md": "16px",
+                        "stack-gap": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "code-sm": ["JetBrains Mono"],
+                        "body-md": ["Geist"],
+                        "title-sm": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "code-md": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["10px", { "lineHeight": "12px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "code-sm": ["11px", { "lineHeight": "14px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "title-sm": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "display-lg": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "code-md": ["13px", { "lineHeight": "18px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex font-body-md overflow-hidden">
+<!-- SideNavBar -->
+<nav class="bg-surface-container dark:bg-surface-container docked h-screen left-0 w-[240px] border-r border-outline-variant dark:border-outline-variant flat no-shadows flex flex-col h-full py-container-padding-md hidden md:flex flex-shrink-0 z-40 transition-all duration-150 ease-in-out">
+<div class="px-container-padding-md mb-8 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-lg">RH</div>
+<div>
+<h1 class="font-label-caps text-label-caps font-bold text-primary">RetryHarbor</h1>
+<p class="font-code-sm text-code-sm text-on-surface-variant">Signal Control</p>
+</div>
+</div>
+<ul class="flex flex-col flex-grow gap-1 px-container-padding-sm">
+<li>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined text-[18px]">dashboard</span>
+                    Operations
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-primary dark:text-primary bg-surface-variant dark:bg-surface-variant border-r-2 border-primary hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined text-[18px] icon-fill">account_tree</span>
+                    Pipeline
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined text-[18px]">monitoring</span>
+                    Insights
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+                    Settings
+                </a>
+</li>
+</ul>
+<ul class="flex flex-col gap-1 mt-auto px-container-padding-sm">
+<li>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined text-[18px]">help</span>
+                    Help
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out font-label-caps text-label-caps" href="#">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+                    Logout
+                </a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-grow flex flex-col h-screen overflow-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface-dim dark:bg-surface-dim docked full-width top-0 z-50 border-b border-outline-variant dark:border-outline-variant flat no-shadows flex justify-between items-center h-14 px-gutter w-full flex-shrink-0">
+<div class="flex items-center gap-4">
+<!-- Mobile Menu Button (hidden on md) -->
+<button class="md:hidden text-on-surface-variant hover:text-on-surface p-1 rounded hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-primary flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse" title="System Online"></div>
+                    RetryHarbor Signal
+                </div>
+</div>
+<div class="flex-grow max-w-md mx-8 hidden sm:flex items-center bg-surface-container rounded-DEFAULT border border-outline-variant focus-within:border-primary focus-within:ring-1 focus-within:ring-primary overflow-hidden h-8">
+<span class="material-symbols-outlined text-on-surface-variant pl-2 text-[18px]">search</span>
+<input class="bg-transparent border-none text-body-sm text-on-surface focus:ring-0 w-full px-2 py-1 placeholder-on-surface-variant h-full font-code-sm" placeholder="Search records by ID..." type="text"/>
+</div>
+<div class="flex items-center gap-1 text-primary dark:text-primary">
+<button class="p-2 rounded-full hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200">
+<span class="material-symbols-outlined">sensors</span>
+</button>
+<button class="p-2 rounded-full hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200 relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-1 rounded-full hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200 ml-2">
+<div class="w-7 h-7 rounded-full bg-surface-variant border border-outline-variant flex items-center justify-center text-on-surface-variant font-label-caps text-[10px] font-bold">
+                        OO
+                    </div>
+</button>
+</div>
+</header>
+<!-- Board Toolbar -->
+<div class="bg-surface border-b border-outline-variant px-gutter py-2 flex items-center justify-between flex-shrink-0 z-30">
+<div class="flex items-center gap-4">
+<h2 class="font-title-sm text-title-sm text-on-surface">Active Pipeline</h2>
+<div class="h-4 w-px bg-outline-variant"></div>
+<div class="flex gap-2">
+<button class="px-3 py-1 bg-surface-container border border-outline-variant rounded text-body-sm text-on-surface hover:bg-surface-bright transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">filter_list</span>
+                        Filter
+                    </button>
+<button class="px-3 py-1 bg-surface-container border border-outline-variant rounded text-body-sm text-on-surface hover:bg-surface-bright transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">group</span>
+                        Assignee
+                    </button>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-body-sm text-on-surface-variant mr-2">12 Active Records</span>
+<button class="px-3 py-1 bg-primary text-on-primary rounded font-title-sm text-title-sm hover:bg-primary-container transition-colors shadow-[0_0_8px_rgba(251,191,36,0.3)]">
+                    + New Record
+                 </button>
+</div>
+</div>
+<!-- Kanban Board Canvas -->
+<div class="flex-grow overflow-x-auto overflow-y-hidden bg-background p-gutter">
+<div class="flex h-full gap-4 min-w-max items-start">
+<!-- Lane: Ingestion -->
+<div class="w-72 flex flex-col h-full max-h-full bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex-shrink-0">
+<div class="p-3 border-b border-outline-variant bg-surface-dim flex justify-between items-center sticky top-0 z-10">
+<div class="flex items-center gap-2">
+<h3 class="font-label-caps text-label-caps text-on-surface">Ingestion</h3>
+<span class="bg-surface-variant text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">3</span>
+</div>
+</div>
+<div class="p-2 overflow-y-auto flex-grow flex flex-col gap-2 custom-scrollbar">
+<!-- Card 1 -->
+<div class="bg-surface-dim border border-outline-variant rounded-lg p-3 hover:bg-surface-bright hover:border-primary transition-all cursor-pointer group shadow-[0_2px_4px_rgba(0,0,0,0.2)]">
+<div class="flex justify-between items-start mb-2">
+<span class="font-code-sm text-code-sm text-primary">REQ-8921</span>
+<div class="bg-tertiary-container/20 text-tertiary-container px-2 py-0.5 rounded-full font-label-caps text-label-caps flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+                                    New
+                                </div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mb-3 line-clamp-2">Inbound payload from Gateway API. Awaiting schema validation.</p>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/50">
+<div class="flex items-center gap-1 text-on-surface-variant font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                    2m
+                                </div>
+<div class="w-6 h-6 rounded-full bg-surface-variant border border-outline-variant flex items-center justify-center text-on-surface-variant font-label-caps text-[9px] font-bold" title="Unassigned">
+                                    --
+                                </div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-dim border border-outline-variant rounded-lg p-3 hover:bg-surface-bright hover:border-primary transition-all cursor-pointer group shadow-[0_2px_4px_rgba(0,0,0,0.2)]">
+<div class="flex justify-between items-start mb-2">
+<span class="font-code-sm text-code-sm text-primary">REQ-8922</span>
+<div class="bg-tertiary-container/20 text-tertiary-container px-2 py-0.5 rounded-full font-label-caps text-label-caps flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+                                    New
+                                </div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mb-3 line-clamp-2">Batch transaction log sync. Large payload size detected.</p>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/50">
+<div class="flex items-center gap-1 text-on-surface-variant font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                    5m
+                                </div>
+<div class="w-6 h-6 rounded-full bg-surface-variant border border-outline-variant flex items-center justify-center text-on-surface-variant font-label-caps text-[9px] font-bold" title="Unassigned">
+                                    --
+                                </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Lane: Processing -->
+<div class="w-72 flex flex-col h-full max-h-full bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex-shrink-0">
+<div class="p-3 border-b border-outline-variant bg-surface-dim flex justify-between items-center sticky top-0 z-10 border-t-2 border-t-secondary">
+<div class="flex items-center gap-2">
+<h3 class="font-label-caps text-label-caps text-on-surface">Processing</h3>
+<span class="bg-surface-variant text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">2</span>
+</div>
+</div>
+<div class="p-2 overflow-y-auto flex-grow flex flex-col gap-2 custom-scrollbar">
+<!-- Card 3 -->
+<div class="bg-surface-dim border border-outline-variant rounded-lg p-3 hover:bg-surface-bright hover:border-primary transition-all cursor-pointer group shadow-[0_2px_4px_rgba(0,0,0,0.2)]">
+<div class="flex justify-between items-start mb-2">
+<span class="font-code-sm text-code-sm text-primary">PRC-4091</span>
+<div class="bg-secondary/20 text-secondary px-2 py-0.5 rounded-full font-label-caps text-label-caps flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+                                    Active
+                                </div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mb-3 line-clamp-2">Normalizing user activity metrics against reference data.</p>
+<div class="w-full bg-surface-container h-1 rounded-full mb-3 overflow-hidden">
+<div class="bg-secondary h-full" style="width: 65%"></div>
+</div>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/50">
+<div class="flex items-center gap-1 text-on-surface-variant font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                    14m
+                                </div>
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-caps text-[9px] font-bold" title="Sarah Jenks">
+                                    SJ
+                                </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Lane: Validation -->
+<div class="w-72 flex flex-col h-full max-h-full bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex-shrink-0">
+<div class="p-3 border-b border-outline-variant bg-surface-dim flex justify-between items-center sticky top-0 z-10 border-t-2 border-t-primary-container">
+<div class="flex items-center gap-2">
+<h3 class="font-label-caps text-label-caps text-on-surface">Validation</h3>
+<span class="bg-surface-variant text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">1</span>
+</div>
+</div>
+<div class="p-2 overflow-y-auto flex-grow flex flex-col gap-2 custom-scrollbar">
+<!-- Card 4 (Warning) -->
+<div class="bg-surface-dim border border-outline-variant rounded-lg p-3 hover:bg-surface-bright hover:border-primary transition-all cursor-pointer group shadow-[0_2px_4px_rgba(0,0,0,0.2)] relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-surface-tint"></div>
+<div class="flex justify-between items-start mb-2 pl-2">
+<span class="font-code-sm text-code-sm text-primary">VAL-1102</span>
+<div class="bg-surface-tint/20 text-surface-tint px-2 py-0.5 rounded-full font-label-caps text-label-caps flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-tint"></span>
+                                    Hold
+                                </div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mb-3 line-clamp-2 pl-2">Checksum mismatch on secondary index. Requires manual override.</p>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/50 pl-2">
+<div class="flex items-center gap-1 text-surface-tint font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                                    45m
+                                </div>
+<div class="flex gap-1">
+<button class="p-1 text-on-surface-variant hover:text-primary transition-colors bg-surface-container rounded" title="Promote to Recovery">
+<span class="material-symbols-outlined text-[14px]">double_arrow</span>
+</button>
+<div class="w-6 h-6 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-label-caps text-[9px] font-bold" title="Mike Ross">
+                                        MR
+                                    </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Lane: Recovery -->
+<div class="w-72 flex flex-col h-full max-h-full bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex-shrink-0">
+<div class="p-3 border-b border-outline-variant bg-surface-dim flex justify-between items-center sticky top-0 z-10 border-t-2 border-t-error">
+<div class="flex items-center gap-2">
+<h3 class="font-label-caps text-label-caps text-on-surface">Recovery</h3>
+<span class="bg-surface-variant text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">2</span>
+</div>
+</div>
+<div class="p-2 overflow-y-auto flex-grow flex flex-col gap-2 custom-scrollbar">
+<!-- Card 5 (Fatal) -->
+<div class="bg-surface-dim border border-error/50 rounded-lg p-3 hover:bg-surface-bright transition-all cursor-pointer group shadow-[0_0_8px_rgba(255,180,171,0.15)] relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-error"></div>
+<div class="flex justify-between items-start mb-2 pl-2">
+<span class="font-code-sm text-code-sm text-error">ERR-9934</span>
+<div class="bg-error/20 text-error px-2 py-0.5 rounded-full font-label-caps text-label-caps flex items-center gap-1 border border-error/30">
+<span class="material-symbols-outlined text-[12px] icon-fill">block</span>
+                                    Fatal
+                                </div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mb-3 line-clamp-2 pl-2">Connection timeout to legacy DB. Max retry limit reached (5/5).</p>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/50 pl-2">
+<div class="flex items-center gap-1 text-error font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                    2h 14m
+                                </div>
+<div class="w-6 h-6 rounded-full bg-surface-variant border border-outline-variant flex items-center justify-center text-on-surface-variant font-label-caps text-[9px] font-bold" title="Unassigned">
+                                    --
+                                </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Lane: Final State -->
+<div class="w-72 flex flex-col h-full max-h-full bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex-shrink-0 opacity-80">
+<div class="p-3 border-b border-outline-variant bg-surface-dim flex justify-between items-center sticky top-0 z-10 border-t-2 border-t-outline">
+<div class="flex items-center gap-2">
+<h3 class="font-label-caps text-label-caps text-on-surface">Final State</h3>
+<span class="bg-surface-variant text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">24</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-[16px]">more_horiz</span></button>
+</div>
+<div class="p-2 overflow-y-auto flex-grow flex flex-col gap-2 custom-scrollbar">
+<!-- Card 6 (Completed) -->
+<div class="bg-surface-dim border border-outline-variant/50 rounded-lg p-3 opacity-70 hover:opacity-100 transition-opacity cursor-pointer">
+<div class="flex justify-between items-start mb-2">
+<span class="font-code-sm text-code-sm text-on-surface-variant line-through decoration-outline-variant">FIN-8820</span>
+<div class="text-outline px-1 py-0.5 font-label-caps text-label-caps flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3 line-clamp-1 text-xs">Successfully routed to long-term storage.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<style>
+        /* Custom Scrollbar for Lanes */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #4f4633; /* outline-variant */
+            border-radius: 4px;
+        }
+        /* Custom Scrollbar for Board Canvas */
+        .flex-grow.overflow-x-auto::-webkit-scrollbar {
+            height: 8px;
+        }
+        .flex-grow.overflow-x-auto::-webkit-scrollbar-track {
+            background: #060e20; /* surface-container-lowest */
+        }
+        .flex-grow.overflow-x-auto::-webkit-scrollbar-thumb {
+            background-color: #2d3449; /* surface-variant */
+            border-radius: 4px;
+        }
+    </style>
+</body></html>

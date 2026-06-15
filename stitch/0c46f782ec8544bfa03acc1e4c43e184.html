@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RetryHarbor Signal - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-on-surface": "#283044",
+                      "on-secondary": "#1000a9",
+                      "surface-dim": "#0b1326",
+                      "error": "#ffb4ab",
+                      "on-tertiary-container": "#005c6e",
+                      "secondary-fixed": "#e1e0ff",
+                      "on-tertiary-fixed": "#001f27",
+                      "on-primary-container": "#6c4f00",
+                      "secondary": "#c0c1ff",
+                      "surface-tint": "#f9bd22",
+                      "surface-container-low": "#131b2e",
+                      "on-primary-fixed-variant": "#5c4300",
+                      "tertiary": "#b6edff",
+                      "background": "#0b1326",
+                      "surface-variant": "#2d3449",
+                      "on-surface": "#dae2fd",
+                      "on-secondary-fixed": "#07006c",
+                      "on-primary-fixed": "#261a00",
+                      "on-tertiary-fixed-variant": "#004e5d",
+                      "surface-container-high": "#222a3d",
+                      "secondary-container": "#3131c0",
+                      "on-secondary-fixed-variant": "#2f2ebe",
+                      "on-background": "#dae2fd",
+                      "on-tertiary": "#003641",
+                      "primary-fixed-dim": "#f9bd22",
+                      "surface-container": "#171f33",
+                      "primary": "#ffe1a7",
+                      "inverse-surface": "#dae2fd",
+                      "secondary-fixed-dim": "#c0c1ff",
+                      "primary-fixed": "#ffdf9f",
+                      "primary-container": "#fbbf24",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-container": "#b0b2ff",
+                      "on-error": "#690005",
+                      "surface": "#0b1326",
+                      "inverse-primary": "#795900",
+                      "surface-container-highest": "#2d3449",
+                      "outline": "#9c8f79",
+                      "on-surface-variant": "#d3c5ac",
+                      "error-container": "#93000a",
+                      "tertiary-fixed": "#afecff",
+                      "surface-bright": "#31394d",
+                      "surface-container-lowest": "#060e20",
+                      "tertiary-container": "#34daff",
+                      "tertiary-fixed-dim": "#30d8fd",
+                      "on-primary": "#402d00",
+                      "outline-variant": "#4f4633"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "container-padding-sm": "12px",
+                      "table-row-height": "36px",
+                      "unit": "4px",
+                      "gutter": "12px",
+                      "container-padding-md": "16px",
+                      "stack-gap": "8px"
+              },
+              "fontFamily": {
+                      "label-caps": ["JetBrains Mono"],
+                      "code-sm": ["JetBrains Mono"],
+                      "body-md": ["Geist"],
+                      "title-sm": ["Geist"],
+                      "display-lg": ["Geist"],
+                      "body-sm": ["Geist"],
+                      "headline-md": ["Geist"],
+                      "code-md": ["JetBrains Mono"]
+              },
+              "fontSize": {
+                      "label-caps": ["10px", {"lineHeight": "12px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "code-sm": ["11px", {"lineHeight": "14px", "fontWeight": "400"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "title-sm": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "display-lg": ["30px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                      "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "code-md": ["13px", {"lineHeight": "18px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        /* Custom scrollbar for technical aesthetic */
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #0b1326; }
+        ::-webkit-scrollbar-thumb { background: #2d3449; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #4f4633; }
+        
+        /* Select element styling */
+        select {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-image: url("data:image/svg+xml;utf8,<svg fill='%23d3c5ac' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>");
+            background-repeat: no-repeat;
+            background-position-x: 98%;
+            background-position-y: 50%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md h-screen w-full flex overflow-hidden antialiased">
+<!-- SideNavBar (from JSON) -->
+<aside class="hidden md:flex flex-col h-full py-container-padding-md bg-surface-container dark:bg-surface-container border-r border-outline-variant dark:border-outline-variant w-[240px] flex-shrink-0 z-40 relative">
+<div class="px-container-padding-md mb-8">
+<div class="font-label-caps text-label-caps font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+                RetryHarbor
+            </div>
+<div class="font-code-sm text-code-sm text-on-surface-variant mt-1 opacity-70">Signal Control</div>
+</div>
+<nav class="flex-1 flex flex-col gap-1 px-3">
+<a class="flex items-center gap-3 px-3 py-2 rounded transition-all duration-150 ease-in-out text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary transition-colors">dashboard</span>
+<span class="font-label-caps text-label-caps">Operations</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded transition-all duration-150 ease-in-out text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary transition-colors">account_tree</span>
+<span class="font-label-caps text-label-caps">Pipeline</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded transition-all duration-150 ease-in-out text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary transition-colors">monitoring</span>
+<span class="font-label-caps text-label-caps">Insights</span>
+</a>
+<!-- Active Tab -->
+<a class="flex items-center gap-3 px-3 py-2 rounded transition-all duration-150 ease-in-out text-primary dark:text-primary bg-surface-variant dark:bg-surface-variant border-r-2 border-primary -mr-3 pr-6" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">tune</span>
+<span class="font-label-caps text-label-caps">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-3 flex flex-col gap-1 border-t border-outline-variant pt-4 mx-3">
+<a class="flex items-center gap-3 px-3 py-2 rounded transition-all duration-150 ease-in-out text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary transition-colors">help</span>
+<span class="font-label-caps text-label-caps">Help</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded transition-all duration-150 ease-in-out text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-error transition-colors">logout</span>
+<span class="font-label-caps text-label-caps">Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col min-w-0 relative">
+<!-- TopAppBar (from JSON) -->
+<header class="flex justify-between items-center h-14 px-gutter w-full bg-surface-dim dark:bg-surface-dim border-b border-outline-variant dark:border-outline-variant flex-shrink-0 relative z-30">
+<div class="flex items-center gap-4">
+<div class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-primary flex items-center gap-2">
+                    RetryHarbor Signal
+                    <div class="w-2 h-2 rounded-full bg-primary animate-pulse ml-2" title="System Online"></div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200 rounded focus-within:ring-1 focus-within:ring-primary">
+<span class="material-symbols-outlined">sensors</span>
+</button>
+<button class="p-2 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200 rounded focus-within:ring-1 focus-within:ring-primary relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full border border-surface-dim"></span>
+</button>
+<button class="p-2 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200 rounded focus-within:ring-1 focus-within:ring-primary ml-2">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Scrollable Settings Canvas -->
+<main class="flex-1 overflow-y-auto p-container-padding-md md:p-6 lg:p-8 flex flex-col">
+<!-- Header Actions -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-6 border-b border-outline-variant">
+<div>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-2">Preferences</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Configure system behavior, display density, and global filters.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 border border-outline-variant rounded bg-transparent text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-bright hover:text-on-surface transition-colors focus:ring-1 focus:ring-primary outline-none" id="btn-reset">
+                        Restore Defaults
+                    </button>
+<button class="px-4 py-2 bg-primary text-on-primary rounded font-title-sm text-title-sm hover:bg-primary-container transition-colors focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background outline-none flex items-center gap-2 shadow-[0_0_12px_rgba(251,191,36,0.15)]" id="btn-save">
+<span class="material-symbols-outlined text-[18px]">save</span>
+                        Save Configuration
+                    </button>
+</div>
+</div>
+<!-- Bento Layout for Settings -->
+<div class="flex flex-col lg:flex-row gap-8 flex-1">
+<!-- Vertical Tabs (Local Navigation) -->
+<nav class="w-full lg:w-[200px] flex-shrink-0 flex lg:flex-col gap-1 overflow-x-auto lg:overflow-visible pb-2 lg:pb-0">
+<button class="flex items-center justify-between px-4 py-2.5 text-left bg-surface-variant border-l-2 border-primary text-primary font-title-sm text-title-sm rounded-r flex-shrink-0 min-w-[120px]">
+                        Workflow
+                        <span class="material-symbols-outlined text-[16px] opacity-70">arrow_forward_ios</span>
+</button>
+<button class="flex items-center justify-between px-4 py-2.5 text-left text-on-surface-variant hover:bg-surface-dim hover:text-on-surface transition-colors font-title-sm text-title-sm rounded border-l-2 border-transparent flex-shrink-0 min-w-[120px]">
+                        Notifications
+                    </button>
+<button class="flex items-center justify-between px-4 py-2.5 text-left text-on-surface-variant hover:bg-surface-dim hover:text-on-surface transition-colors font-title-sm text-title-sm rounded border-l-2 border-transparent flex-shrink-0 min-w-[120px]">
+                        Display
+                    </button>
+<button class="flex items-center justify-between px-4 py-2.5 text-left text-on-surface-variant hover:bg-surface-dim hover:text-on-surface transition-colors font-title-sm text-title-sm rounded border-l-2 border-transparent flex-shrink-0 min-w-[120px]">
+                        Filters
+                    </button>
+</nav>
+<!-- Configuration Panels -->
+<div class="flex-1 max-w-4xl flex flex-col gap-8">
+<!-- Panel: Workflow -->
+<section class="bg-surface-dim border border-outline-variant rounded-lg p-6 lg:p-8 flex flex-col gap-8 shadow-sm">
+<div class="flex items-center gap-3 border-b border-outline-variant pb-4">
+<span class="material-symbols-outlined text-primary text-[24px]">account_tree</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Workflow Engine</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+<!-- Input Group -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Default Retry Attempts</label>
+<input class="bg-background border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary px-3 py-2 font-code-md text-code-md text-on-surface outline-none transition-all w-full" max="10" min="0" type="number" value="3"/>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Global maximum before falling back to DLQ.</p>
+</div>
+<!-- Input Group -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Supervisor Timeout (ms)</label>
+<input class="bg-background border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary px-3 py-2 font-code-md text-code-md text-on-surface outline-none transition-all w-full" step="100" type="number" value="5000"/>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Maximum wait time for inter-service signals.</p>
+</div>
+</div>
+<!-- Toggle -->
+<div class="flex items-center justify-between p-4 bg-background border border-outline-variant rounded-lg">
+<div class="flex flex-col gap-1 pr-4">
+<span class="font-title-sm text-title-sm text-on-surface">Strict Ordering Mode</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Enforce FIFO processing for grouped events. May reduce throughput.</span>
+</div>
+<button class="w-10 h-6 bg-surface-variant border border-outline-variant rounded-full relative p-1 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-dim transition-colors flex-shrink-0" id="toggle-strict" onclick="this.classList.toggle('bg-primary'); this.classList.toggle('border-primary'); this.querySelector('div').classList.toggle('translate-x-4'); this.querySelector('div').classList.toggle('bg-on-primary'); this.querySelector('div').classList.toggle('bg-on-surface-variant');" type="button">
+<div class="w-4 h-4 bg-on-surface-variant rounded-full absolute left-[1px] top-[1px] transition-transform duration-200 ease-in-out shadow-sm"></div>
+</button>
+</div>
+</section>
+<!-- Panel: Display -->
+<section class="bg-surface-dim border border-outline-variant rounded-lg p-6 lg:p-8 flex flex-col gap-8 shadow-sm">
+<div class="flex items-center gap-3 border-b border-outline-variant pb-4">
+<span class="material-symbols-outlined text-primary text-[24px]">desktop_windows</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Display &amp; Interface</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">UI Density</label>
+<select class="bg-background border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary px-3 py-2 font-body-md text-body-md text-on-surface outline-none transition-all w-full cursor-pointer">
+<option selected="" value="compact">Compact (High Density)</option>
+<option value="standard">Standard (Readable)</option>
+<option value="relaxed">Relaxed (Touch-friendly)</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Syntax Highlighting Theme</label>
+<select class="bg-background border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary px-3 py-2 font-body-md text-body-md text-on-surface outline-none transition-all w-full cursor-pointer">
+<option value="monokai">Monokai Dark</option>
+<option selected="" value="dracula">Dracula Canary</option>
+<option value="github">GitHub Dark</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Panel: Filters -->
+<section class="bg-surface-dim border border-outline-variant rounded-lg p-6 lg:p-8 flex flex-col gap-6 shadow-sm">
+<div class="flex items-center justify-between border-b border-outline-variant pb-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px]">filter_alt</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Saved Views &amp; Filters</h2>
+</div>
+</div>
+<!-- Data Table for Filters -->
+<div class="border border-outline-variant rounded overflow-hidden bg-background">
+<!-- Header -->
+<div class="flex items-center px-4 h-table-row-height bg-surface-dim border-b border-outline-variant text-on-surface-variant font-label-caps text-label-caps">
+<div class="flex-1">Filter Name</div>
+<div class="w-32">Scope</div>
+<div class="w-24 text-right">Actions</div>
+</div>
+<!-- Rows -->
+<div class="flex flex-col">
+<div class="flex items-center px-4 h-table-row-height border-b border-outline-variant last:border-0 hover:bg-surface-bright transition-colors group">
+<div class="flex-1 font-body-md text-body-md text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+                                        Critical Failures &gt; 5m
+                                    </div>
+<div class="w-32 font-code-sm text-code-sm text-on-surface-variant">Global</div>
+<div class="w-24 flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-on-surface-variant hover:text-primary transition-colors" title="Edit"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="text-on-surface-variant hover:text-error transition-colors" title="Delete"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+</div>
+</div>
+<div class="flex items-center px-4 h-table-row-height border-b border-outline-variant last:border-0 hover:bg-surface-bright transition-colors group">
+<div class="flex-1 font-body-md text-body-md text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                                        Pending Payment Retries
+                                    </div>
+<div class="w-32 font-code-sm text-code-sm text-on-surface-variant">Local</div>
+<div class="w-24 flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-on-surface-variant hover:text-primary transition-colors" title="Edit"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="text-on-surface-variant hover:text-error transition-colors" title="Delete"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Bottom spacer for scroll -->
+<div class="h-12 w-full flex-shrink-0"></div>
+</main>
+</div>
+<!-- Feedback Toast -->
+<div class="fixed bottom-6 right-6 bg-surface-bright border border-primary text-primary px-4 py-3 rounded shadow-[0_4px_24px_rgba(0,0,0,0.4)] flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300 z-50 pointer-events-none" id="save-toast">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-title-sm text-title-sm">Configuration synchronized</span>
+</div>
+<script>
+        // Simple interaction logic for the toast feedback
+        document.getElementById('btn-save').addEventListener('click', function() {
+            const toast = document.getElementById('save-toast');
+            // Animate in
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            
+            // Add a brief pulse to the button itself for immediate tactical feedback
+            this.classList.add('scale-95');
+            setTimeout(() => this.classList.remove('scale-95'), 100);
+
+            // Animate out after 3 seconds
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        });
+    </script>
+</body></html>

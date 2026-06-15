@@ -1,0 +1,56 @@
+[
+  {
+    "screenId": "1d010aa9a4b14e959aeff2e22f317917",
+    "name": "Record Operations - RetryHarbor Signal",
+    "type": "app-screen",
+    "description": "Record Operations - RetryHarbor Signal screen",
+    "surfaceIds": [
+      "SURF_RECORD_OPERATIONS"
+    ]
+  },
+  {
+    "screenId": "0c46f782ec8544bfa03acc1e4c43e184",
+    "name": "Settings and Preferences - RetryHarbor Signal",
+    "type": "settings",
+    "description": "Settings and Preferences - RetryHarbor Signal screen",
+    "surfaceIds": [
+      "SURF_SETTINGS_AND_PREFERENCES"
+    ]
+  },
+  {
+    "screenId": "c0d4fbb6967141f491c84f7d9a6c8673",
+    "name": "Insights - RetryHarbor Signal",
+    "type": "app-screen",
+    "description": "Insights - RetryHarbor Signal screen",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "860b97cf7e2e4267a7502ba4984eef0d",
+    "name": "Pipeline Board - RetryHarbor Signal",
+    "type": "app-screen",
+    "description": "Pipeline Board - RetryHarbor Signal screen",
+    "surfaceIds": [
+      "SURF_PIPELINE_BOARD"
+    ]
+  },
+  {
+    "screenId": "96313d727aee461ea1fb12e83c77d6fc",
+    "name": "Record Editor - RetryHarbor Signal",
+    "type": "form",
+    "description": "Record Editor - RetryHarbor Signal screen",
+    "surfaceIds": [
+      "SURF_RECORD_EDITOR"
+    ]
+  },
+  {
+    "screenId": "283b339f722b42489d9d1e0928a71cae",
+    "name": "Empty and Error Recovery - RetryHarbor Signal",
+    "type": "error",
+    "description": "Empty and Error Recovery - RetryHarbor Signal screen",
+    "surfaceIds": [
+      "SURF_EMPTY_AND_ERROR_RECOVERY"
+    ]
+  }
+]

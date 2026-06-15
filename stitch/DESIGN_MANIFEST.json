@@ -1,0 +1,68 @@
+[
+  {
+    "screenId": "1d010aa9a4b14e959aeff2e22f317917",
+    "title": "Record Operations - RetryHarbor Signal",
+    "htmlFile": "1d010aa9a4b14e959aeff2e22f317917.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzY0MzA1MGY5NDMyYzRiM2Q4ODg5YjM4NWVkN2NkZGZmEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDMwODc2MDE2Mjc2MDE4NDkxMw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/retryharbor-signal-53fe36d1/stitch/1d010aa9a4b14e959aeff2e22f317917.html",
+    "surfaceIds": [
+      "SURF_RECORD_OPERATIONS"
+    ]
+  },
+  {
+    "screenId": "0c46f782ec8544bfa03acc1e4c43e184",
+    "title": "Settings and Preferences - RetryHarbor Signal",
+    "htmlFile": "0c46f782ec8544bfa03acc1e4c43e184.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzRkMzUxMzNjZmRjZTQ1YzFiMDY0MGEyZGFmMmE5YTAwEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDMwODc2MDE2Mjc2MDE4NDkxMw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/retryharbor-signal-53fe36d1/stitch/0c46f782ec8544bfa03acc1e4c43e184.html",
+    "surfaceIds": [
+      "SURF_SETTINGS_AND_PREFERENCES"
+    ]
+  },
+  {
+    "screenId": "c0d4fbb6967141f491c84f7d9a6c8673",
+    "title": "Insights - RetryHarbor Signal",
+    "htmlFile": "c0d4fbb6967141f491c84f7d9a6c8673.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzUxYzI2ZjQzNzVkYzQ4MTFhYjRmMDdjOTk2MTIzYzgyEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDMwODc2MDE2Mjc2MDE4NDkxMw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/retryharbor-signal-53fe36d1/stitch/c0d4fbb6967141f491c84f7d9a6c8673.html",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "860b97cf7e2e4267a7502ba4984eef0d",
+    "title": "Pipeline Board - RetryHarbor Signal",
+    "htmlFile": "860b97cf7e2e4267a7502ba4984eef0d.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzk5NmIzNzg3NTY5ODQyYzlhNTc3YzNmY2FiNzNkMzVhEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDMwODc2MDE2Mjc2MDE4NDkxMw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/retryharbor-signal-53fe36d1/stitch/860b97cf7e2e4267a7502ba4984eef0d.html",
+    "surfaceIds": [
+      "SURF_PIPELINE_BOARD"
+    ]
+  },
+  {
+    "screenId": "96313d727aee461ea1fb12e83c77d6fc",
+    "title": "Record Editor - RetryHarbor Signal",
+    "htmlFile": "96313d727aee461ea1fb12e83c77d6fc.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2IxYmI2M2ZjMGQ2NDQyOThhYjg3ZjllM2ZiMTlhMDg3EgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDMwODc2MDE2Mjc2MDE4NDkxMw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/retryharbor-signal-53fe36d1/stitch/96313d727aee461ea1fb12e83c77d6fc.html",
+    "surfaceIds": [
+      "SURF_RECORD_EDITOR"
+    ]
+  },
+  {
+    "screenId": "283b339f722b42489d9d1e0928a71cae",
+    "title": "Empty and Error Recovery - RetryHarbor Signal",
+    "htmlFile": "283b339f722b42489d9d1e0928a71cae.html",
+    "deviceType": "DESKTOP",
+    "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2UwODZkODNiNDg1ZjQ5NjQ4YWIzZDcyMDhkNzhkYWNmEgsSBxCN19Wi9xcYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDMwODc2MDE2Mjc2MDE4NDkxMw&filename=&opi=96797242",
+    "localHtml": "/Users/setrox/projects/retryharbor-signal-53fe36d1/stitch/283b339f722b42489d9d1e0928a71cae.html",
+    "surfaceIds": [
+      "SURF_EMPTY_AND_ERROR_RECOVERY"
+    ]
+  }
+]

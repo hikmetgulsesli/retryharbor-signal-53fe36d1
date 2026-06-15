@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RetryHarbor Signal - Record Editor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#283044",
+                        "on-secondary": "#1000a9",
+                        "surface-dim": "#0b1326",
+                        "error": "#ffb4ab",
+                        "on-tertiary-container": "#005c6e",
+                        "secondary-fixed": "#e1e0ff",
+                        "on-tertiary-fixed": "#001f27",
+                        "on-primary-container": "#6c4f00",
+                        "secondary": "#c0c1ff",
+                        "surface-tint": "#f9bd22",
+                        "surface-container-low": "#131b2e",
+                        "on-primary-fixed-variant": "#5c4300",
+                        "tertiary": "#b6edff",
+                        "background": "#0b1326",
+                        "surface-variant": "#2d3449",
+                        "on-surface": "#dae2fd",
+                        "on-secondary-fixed": "#07006c",
+                        "on-primary-fixed": "#261a00",
+                        "on-tertiary-fixed-variant": "#004e5d",
+                        "surface-container-high": "#222a3d",
+                        "secondary-container": "#3131c0",
+                        "on-secondary-fixed-variant": "#2f2ebe",
+                        "on-background": "#dae2fd",
+                        "on-tertiary": "#003641",
+                        "primary-fixed-dim": "#f9bd22",
+                        "surface-container": "#171f33",
+                        "primary": "#ffe1a7",
+                        "inverse-surface": "#dae2fd",
+                        "secondary-fixed-dim": "#c0c1ff",
+                        "primary-fixed": "#ffdf9f",
+                        "primary-container": "#fbbf24",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-container": "#b0b2ff",
+                        "on-error": "#690005",
+                        "surface": "#0b1326",
+                        "inverse-primary": "#795900",
+                        "surface-container-highest": "#2d3449",
+                        "outline": "#9c8f79",
+                        "on-surface-variant": "#d3c5ac",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#afecff",
+                        "surface-bright": "#31394d",
+                        "surface-container-lowest": "#060e20",
+                        "tertiary-container": "#34daff",
+                        "tertiary-fixed-dim": "#30d8fd",
+                        "on-primary": "#402d00",
+                        "outline-variant": "#4f4633"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-padding-sm": "12px",
+                        "table-row-height": "36px",
+                        "unit": "4px",
+                        "gutter": "12px",
+                        "container-padding-md": "16px",
+                        "stack-gap": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "code-sm": ["JetBrains Mono"],
+                        "body-md": ["Geist"],
+                        "title-sm": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "code-md": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["10px", { "lineHeight": "12px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "code-sm": ["11px", { "lineHeight": "14px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "title-sm": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "display-lg": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "code-md": ["13px", { "lineHeight": "18px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Geist', sans-serif; background-color: #020617; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        /* Pulse Animation for unsaved changes */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(249, 189, 34, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 4px rgba(249, 189, 34, 0); }
+            100% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(249, 189, 34, 0); }
+        }
+        .pulse-indicator { animation: pulse-ring 2s infinite; }
+    </style>
+</head>
+<body class="bg-background text-on-surface h-screen flex overflow-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar -->
+<nav class="docked h-screen left-0 w-[240px] bg-surface-container dark:bg-surface-container border-r border-outline-variant dark:border-outline-variant flat no-shadows flex flex-col h-full py-container-padding-md hidden md:flex shrink-0">
+<div class="px-gutter mb-8 flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary font-bold">R</div>
+<div>
+<div class="font-label-caps text-label-caps font-bold text-primary tracking-tight">RetryHarbor</div>
+<div class="font-code-sm text-code-sm text-on-surface-variant">Signal Control</div>
+</div>
+</div>
+<div class="flex-1 flex flex-col gap-1 px-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-primary dark:text-primary bg-surface-variant dark:bg-surface-variant border-r-2 border-primary transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[18px]">dashboard</span>
+<span class="font-label-caps text-label-caps">Operations</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[18px]">account_tree</span>
+<span class="font-label-caps text-label-caps">Pipeline</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[18px]">monitoring</span>
+<span class="font-label-caps text-label-caps">Insights</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span class="font-label-caps text-label-caps">Settings</span>
+</a>
+</div>
+<div class="mt-auto flex flex-col gap-1 px-2 border-t border-outline-variant pt-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[18px]">help</span>
+<span class="font-label-caps text-label-caps">Help</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-DEFAULT text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright text-on-surface transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span class="font-label-caps text-label-caps">Logout</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col min-w-0 overflow-hidden">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 z-50 bg-surface-dim dark:bg-surface-dim border-b border-outline-variant dark:border-outline-variant flat no-shadows flex justify-between items-center h-14 px-gutter w-full shrink-0">
+<div class="flex items-center gap-4">
+<span class="md:hidden font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-primary">RetryHarbor Signal</span>
+<div class="hidden md:flex items-center gap-2 px-3 py-1.5 bg-background rounded border border-outline-variant focus-within:ring-1 focus-within:ring-primary focus-within:border-primary transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">search</span>
+<input class="bg-transparent border-none outline-none text-code-sm text-on-surface placeholder:text-on-surface-variant w-64 p-0 focus:ring-0" placeholder="Search operations..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-8 h-8 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200">
+<span class="material-symbols-outlined text-[20px]">sensors</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200 relative">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error border border-surface-dim"></span>
+</button>
+<div class="w-px h-4 bg-outline-variant mx-1"></div>
+<button class="w-8 h-8 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-bright dark:hover:bg-surface-bright transition-colors duration-200">
+<span class="material-symbols-outlined text-[20px]">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Editor Canvas -->
+<div class="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8 bg-background">
+<div class="max-w-4xl mx-auto flex flex-col gap-6">
+<!-- Header / Breadcrumbs -->
+<div class="flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2 font-code-sm text-code-sm text-on-surface-variant mb-2">
+<a class="hover:text-primary transition-colors" href="#">Operations</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface">Record Editor</span>
+</div>
+<div class="flex items-center gap-3">
+<h1 class="font-headline-md text-headline-md text-on-surface m-0 flex items-center gap-2">
+<span class="material-symbols-outlined">edit_document</span>
+                                Edit Job Record #892-A
+                            </h1>
+<div class="w-2 h-2 rounded-full bg-primary-fixed-dim pulse-indicator" title="Unsaved Changes"></div>
+<span class="font-code-sm text-code-sm text-surface-tint">Unsaved Changes</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 rounded border border-outline-variant text-on-surface font-title-sm text-title-sm hover:bg-surface-bright transition-colors">
+                            ACT_CANCEL_EDIT
+                        </button>
+<button class="px-4 py-2 rounded bg-primary text-on-primary font-title-sm text-title-sm hover:bg-primary-fixed hover:opacity-90 transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">save</span>
+                            ACT_SAVE_RECORD
+                        </button>
+</div>
+</div>
+<!-- Form Area -->
+<div class="bg-surface-dim rounded-lg border border-outline-variant p-container-padding-md md:p-6 shadow-[0_4px_24px_-8px_rgba(0,0,0,0.5)]">
+<form class="grid grid-cols-1 md:grid-cols-12 gap-x-6 gap-y-6">
+<!-- Job Name -->
+<div class="md:col-span-12 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-1">
+                                Job Name <span class="text-error">*</span>
+</label>
+<input class="w-full bg-background border border-outline-variant rounded p-2.5 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" type="text" value="Sync Worker Alpha"/>
+</div>
+<!-- Supervisor ID (Error State) -->
+<div class="md:col-span-6 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-1">
+                                Supervisor ID <span class="text-error">*</span>
+</label>
+<input class="w-full bg-background border border-error rounded p-2.5 font-code-md text-code-md text-on-surface focus:outline-none focus:ring-1 focus:ring-error transition-colors" type="text" value="USR-99X-INVALID"/>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-error text-[14px]">error</span>
+<span class="font-code-sm text-code-sm text-error">Invalid Supervisor ID</span>
+</div>
+</div>
+<!-- Retry Policy -->
+<div class="md:col-span-6 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-1">
+                                Retry Policy <span class="text-error">*</span>
+</label>
+<div class="relative">
+<select class="w-full bg-background border border-outline-variant rounded p-2.5 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary appearance-none transition-colors pr-10">
+<option value="immediate">Immediate</option>
+<option selected="" value="exponential">Exponential Backoff</option>
+<option value="manual">Manual Intervention</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">arrow_drop_down</span>
+</div>
+</div>
+<!-- Target URL -->
+<div class="md:col-span-12 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">
+                                Target URL
+                            </label>
+<div class="flex rounded border border-outline-variant focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-colors overflow-hidden">
+<span class="bg-surface-bright px-3 py-2.5 font-code-md text-code-md text-on-surface-variant border-r border-outline-variant flex items-center">https://</span>
+<input class="flex-1 bg-background border-none p-2.5 font-code-md text-code-md text-on-surface focus:ring-0" type="text" value="api.internal.retryharbor.com/v2/ingest"/>
+</div>
+</div>
+<!-- Meta Tags -->
+<div class="md:col-span-12 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">
+                                Meta Tags
+                            </label>
+<div class="bg-background border border-outline-variant rounded p-2 focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-colors min-h-[100px]">
+<div class="flex flex-wrap gap-2 mb-2">
+<span class="inline-flex items-center gap-1 bg-surface-bright px-2 py-1 rounded font-code-sm text-code-sm text-on-surface border border-outline-variant">
+                                        production
+                                        <button class="hover:text-error transition-colors material-symbols-outlined text-[14px]">close</button>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-bright px-2 py-1 rounded font-code-sm text-code-sm text-on-surface border border-outline-variant">
+                                        high-priority
+                                        <button class="hover:text-error transition-colors material-symbols-outlined text-[14px]">close</button>
+</span>
+</div>
+<input class="w-full bg-transparent border-none p-1 font-code-md text-code-md text-on-surface focus:ring-0 placeholder:text-on-surface-variant" placeholder="Add tag and press Enter..." type="text"/>
+</div>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Press Enter or comma to add a tag.</span>
+</div>
+</form>
+</div>
+<!-- System Audit Footer (Decorative Density) -->
+<div class="flex items-center justify-between border-t border-outline-variant pt-4 mt-2">
+<div class="flex gap-6">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Created By</span>
+<span class="font-code-sm text-code-sm text-on-surface">SYS_AUTO</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Last Modified</span>
+<span class="font-code-sm text-code-sm text-on-surface">2023-10-27T14:32:01Z</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Revision</span>
+<span class="font-code-sm text-code-sm text-on-surface">v.14</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
