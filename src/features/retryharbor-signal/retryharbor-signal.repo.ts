@@ -59,12 +59,14 @@ function isRetrySettings(value: unknown): value is RetrySettings {
 
 function isPersistedState(value: unknown): value is PersistedState {
   if (typeof value !== 'object' || value === null) return false;
-  const candidate = value as Record<string, unknown>;
+  const candidate = value as Partial<PersistedState>;
   return (
     typeof candidate.screen === 'string' &&
     SCREEN_IDS.includes(candidate.screen as ScreenId) &&
     Array.isArray(candidate.records) &&
     candidate.records.every(isRetryRecord) &&
+    typeof candidate.settings === 'object' &&
+    candidate.settings !== null &&
     isRetrySettings(candidate.settings)
   );
 }
